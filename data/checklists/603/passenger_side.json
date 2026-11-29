@@ -620,6 +620,14 @@
               "qty": 5
             },
             {
+              "name": "Bracket for 3 IV Pumps",
+              "qty": 1
+            },
+            {
+              "name": "Bracket for 2 IV Pumps",
+              "qty": 1
+            },
+            {
               "name": "IV Pump Chargers",
               "qty": 3
             },
@@ -634,14 +642,6 @@
           "items": [
             {
               "name": "Hamilton T1 Ventilator",
-              "qty": 1
-            },
-            {
-              "name": "Bracket for 3 IV Pumps",
-              "qty": 1
-            },
-            {
-              "name": "Bracket for 2 IV Pumps",
               "qty": 1
             },
             {
