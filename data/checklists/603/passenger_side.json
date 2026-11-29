@@ -58,6 +58,10 @@
               "name": "Thigh",
               "qty": 1,
               "group": "Manual BP Cuffs"
+            },
+            {
+              "name": "Bubbler",
+              "qty": 2
             }
           ]
         },
@@ -669,10 +673,6 @@
               "name": "Sterile Water for Inhalation Bag 1000mL",
               "qty": 3,
               "expires": true
-            },
-            {
-              "name": "Bubbler",
-              "qty": 2
             }
           ]
         }
