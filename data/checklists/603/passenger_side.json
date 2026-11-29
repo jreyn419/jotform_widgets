@@ -608,10 +608,6 @@
               "qty": 1
             },
             {
-              "name": "Stretcher Battery",
-              "qty": 1
-            },
-            {
               "name": "Portable Suction + charger",
               "qty": 1
             },
@@ -646,6 +642,10 @@
             },
             {
               "name": "Bracket for 2 IV Pumps",
+              "qty": 1
+            },
+            {
+              "name": "Stretcher Battery",
               "qty": 1
             }
           ]
