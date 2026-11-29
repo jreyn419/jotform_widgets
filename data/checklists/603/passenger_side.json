@@ -161,8 +161,8 @@
               "qty": 6
             },
             {
-              "name": "Alcohol Prep Pads Box",
-              "qty": 1,
+              "name": "Alcohol Prep Pads",
+              "qty": 20,
               "expires": true
             },
             {
@@ -171,13 +171,13 @@
               "expires": true
             },
             {
-              "name": "Chlorhexidine Swabs Box",
-              "qty": 1,
+              "name": "Chlorhexidine Swabs",
+              "qty": 20,
               "expires": true
             },
             {
-              "name": "Nail Polish Remover Box",
-              "qty": 1
+              "name": "Nail Polish Remover Pads",
+              "qty": 20
             },
             {
               "name": "25G Safety Needle",
