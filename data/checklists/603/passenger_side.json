@@ -429,27 +429,6 @@
               "group": "Monitor Cables"
             },
             {
-              "name": "Sterile 2x2",
-              "qty": 6,
-              "group": "Glucometer kit"
-            },
-            {
-              "name": "Adhesive Bandages",
-              "qty": 6,
-              "group": "Glucometer kit"
-            },
-            {
-              "name": "Alcohol Prep Pads",
-              "qty": 6,
-              "group": "Glucometer kit",
-              "expires": true
-            },
-            {
-              "name": "Glucometer",
-              "qty": 1,
-              "group": "Glucometer kit"
-            },
-            {
               "name": "7",
               "qty": 1,
               "group": "Monitor BP Cuffs"
@@ -554,6 +533,31 @@
               "name": "Electrode Bag",
               "qty": 1,
               "expires": true
+            },
+            {
+              "name": "Sterile 2x2",
+              "qty": 6,
+              "group": "Glucometer kit"
+            },
+            {
+              "name": "Adhesive Bandages",
+              "qty": 6,
+              "group": "Glucometer kit"
+            },
+            {
+              "name": "Alcohol Prep Pads",
+              "qty": 6,
+              "group": "Glucometer kit",
+              "expires": true
+            },
+            {
+              "name": "Glucometer",
+              "qty": 1,
+              "group": "Glucometer kit"
+            },
+            {
+              "name": "Doppler",
+              "qty": 1
             }
           ]
         }
@@ -609,10 +613,6 @@
             },
             {
               "name": "Portable Suction + charger",
-              "qty": 1
-            },
-            {
-              "name": "Doppler",
               "qty": 1
             },
             {
