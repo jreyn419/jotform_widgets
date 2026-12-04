@@ -3675,8 +3675,13 @@
     // VERSION & CHANGELOG
     // =====================================================
 
-    var VERSION = '1.49.0';
+    var VERSION = '1.49.1';
     var CHANGELOG = [
+      { version: '1.49.1', date: '2026-12-04', changes: [
+        'Fixed: answering the seal check could be undone a moment later when the last submission arrived from Jotform in the background. An area marked Not sealed was sealed again, and one inside a container disappeared inside it. The seal check now waits for that answer (3 seconds at most), and seals changed on this visit are never overwritten by it',
+        'The background restore no longer clears counts, O2 readings or answers already made on this visit; only an area that turns out to be open is reset',
+        'A submission and this tablet\u2019s saved seals now carry the same time, so the tablet no longer takes its own last submission for a newer one from elsewhere',
+      ]},
       { version: '1.49.0', date: '2026-10-22', changes: [
         'Supplies used: a bar at the bottom of the screen reads Review & Save once anything is added, and becomes Save on the list, so the list is not left unsaved',
         'An item that keeps lots asks for its lot as soon as it is added: one large button per lot (and Lot not listed), a tap gives one used to that lot, and the sheet closes once every one has its lot. On the list, each such item shows its lots with Change, or Pick lot when one is still needed',
@@ -4330,7 +4335,10 @@
         for (var li = 0; li < lots[lk].length; li++) delete lots[lk][li].usedOnCall;
         if (!lots[lk].length) delete lots[lk];
       }
-      saveSealState();
+      // The same stamp on both, so this tablet does not later take its own
+      // submission for a newer one from elsewhere
+      var submittedAt = Date.now();
+      saveSealState(submittedAt);
       var reportedReplacements = lotReplacements;
       lotReplacements = [];
       var syncData = {
@@ -4345,7 +4353,7 @@
         rig: currentRig,
         checklist: currentChecklist,
         crew: currentCrew,
-        timestamp: Date.now()
+        timestamp: submittedAt
       };
       return { value: submitReport + '\n\n___SYNC_DATA___\n' + JSON.stringify(syncData), sync: syncData };
     }
@@ -4372,14 +4380,14 @@
       return getStorageKey() + '_seals';
     }
 
-    function saveSealState() {
+    function saveSealState(ts) {
       if (!stateReady) return;
       try {
         var sealData = {
           taggedAreas: taggedAreas,
           brokenSeals: brokenSeals,
           lots: lots,
-          timestamp: Date.now()
+          timestamp: ts || Date.now()
         };
         localStorage.setItem(getSealStorageKey(), JSON.stringify(sealData));
       } catch (e) {}
@@ -5491,8 +5499,15 @@
     }
 
     // Forget everything from the previously loaded checklist
+    // While the last submission is fetched in the background, the seal check
+    // waits; seals the crew changes this visit are never overwritten by it
+    var remoteSealPending = false;
+    var sealsEditedThisVisit = false;
+
     function resetRuntimeState() {
       stateReady = false;
+      remoteSealPending = false;
+      sealsEditedThisVisit = false;
       INVENTORY = {};
       itemStates = {}; restockStatus = {}; taggedAreas = {}; brokenSeals = [];
       lots = {}; lotReplacements = []; expiryShown = false;
@@ -10073,6 +10088,7 @@
     }
 
     function sealAllAreas() {
+      sealsEditedThisVisit = true;
       var sealed = 0;
       // Innermost areas first, so a container becomes sealable once what is inside it is sealed
       var list = orderedSealableAreas();
@@ -10931,6 +10947,7 @@
     // without a recount (its contents are as they were sealed) and must be
     // sealed again; the widget asks to reseal it right away.
     function replaceLot(entry, newLot, newExp, newQty) {
+      sealsEditedThisVisit = true;
       var key = entry.key;
       var now = Date.now();
       var list = lots[key] || [];
@@ -11039,6 +11056,7 @@
 
     function tagArea(areaName) {
       if (!sealableAreas[areaName]) return;
+      sealsEditedThisVisit = true;
       if (!isAreaAllOk(areaName) && !isAreaSealable(areaName)) return;
       var now = new Date();
       taggedAreas[areaName] = {
@@ -11141,6 +11159,7 @@
     }
 
     function breakSeal(areaName, reason) {
+      sealsEditedThisVisit = true;
       // For containers, offer to also break the seals inside
       if (areaHierarchy[areaName]) {
         var hasSealableChildren = false;
@@ -11230,7 +11249,7 @@
     // Called once the restored state is in place: ask about seals from an
     // earlier day before the count starts
     function maybeStartSealCheck() {
-      if (!stateReady) return;
+      if (!stateReady || remoteSealPending) return;
       if (sealCheckPending().length === 0) {
         if (sealCheckOpen()) closeSealCheck();
         maybeStartExpiryCheck();
@@ -11276,6 +11295,7 @@
     // and any seals that were inside it are asked about next.
     function answerSealCheck(areaName, stillSealed) {
       if (!taggedAreas[areaName]) return;
+      sealsEditedThisVisit = true;
       if (stillSealed) {
         taggedAreas[areaName].checkedOn = shiftDay(new Date());
       } else {
@@ -11291,6 +11311,7 @@
     }
 
     function confirmAllSealsPresent() {
+      sealsEditedThisVisit = true;
       var pending = sealCheckPending();
       var today = shiftDay(new Date());
       for (var i = 0; i < pending.length; i++) taggedAreas[pending[i]].checkedOn = today;
@@ -12729,6 +12750,8 @@
           setLoading(false);
           resizeWidget();
           refreshTodayStatus();
+          // With an API key the last submission is fetched below; the seal check waits for it
+          remoteSealPending = !!JFCustomWidget.getWidgetSetting('jotformApiKey');
           maybeStartSealCheck();
           applyUsageOnOpen();
 
@@ -12743,8 +12766,20 @@
             var qid = fp.qid || null;
             // Use the timestamp from BEFORE saveState() wrote a fresh one
             var localTs = preSaveSealTs;
+            var openedFor = currentRig + '|' + currentChecklist;
+
+            // The seal check waits for the answer (3 seconds at most), so the
+            // crew does not answer about seals that are about to change
+            remoteSealPending = true;
+            var releaseSealCheck = function() {
+              if (!remoteSealPending || openedFor !== currentRig + '|' + currentChecklist) return;
+              remoteSealPending = false;
+              maybeStartSealCheck();
+            };
+            setTimeout(releaseSealCheck, 3000);
 
             fetchLatestSealState(apiBase, formID, apiKey, qid, function(remote) {
+              if (openedFor !== currentRig + '|' + currentChecklist || !stateReady) return;
               if (remote && !remote.taggedAreas && remote.lots && remote.timestamp > localTs) {
                 // Only lots changed elsewhere: take them, keep this visit's counts
                 lots = remote.lots;
@@ -12752,18 +12787,23 @@
                 saveSealState();
                 maybeStartExpiryCheck();
               }
-              if (remote && remote.taggedAreas && remote.timestamp > localTs) {
+              // A newer submission from elsewhere brings its seals, unless the
+              // crew has already changed seals on this visit: theirs stand
+              if (remote && remote.taggedAreas && remote.timestamp > localTs && !sealsEditedThisVisit) {
                 if (remote.lots) lots = remote.lots;
+                var wasSealed = taggedAreas;
                 taggedAreas = remote.taggedAreas;
-                // Its broken seals were reported in that submission: not again
+                // Its broken seals were reported in that submission: not again.
+                // An area sealed here but open there is counted from zero; any
+                // counts, O2 readings and answers already made this visit stay
+                for (var ws in wasSealed) if (!taggedAreas[ws]) resetAreaItems(ws);
                 autoBreakOverdueSeals();
-                clearUnsealedItemStates();
                 buildUI();
                 saveSealState();
                 resizeWidget();
-                maybeStartSealCheck();
                 applyUsageOnOpen();
               }
+              releaseSealCheck();
             });
           }
           } // end continueAfterInventoryLoad
