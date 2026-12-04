@@ -58,10 +58,6 @@
               "name": "Thigh",
               "qty": 1,
               "group": "Manual BP Cuffs"
-            },
-            {
-              "name": "Bubbler",
-              "qty": 2
             }
           ]
         },
@@ -89,6 +85,10 @@
             {
               "name": "Curad Adhesive Bandages Box",
               "qty": 1
+            },
+            {
+              "name": "Bubbler",
+              "qty": 2
             }
           ]
         }
