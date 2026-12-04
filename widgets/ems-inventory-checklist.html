@@ -3675,8 +3675,11 @@
     // VERSION & CHANGELOG
     // =====================================================
 
-    var VERSION = '1.49.1';
+    var VERSION = '1.49.2';
     var CHANGELOG = [
+      { version: '1.49.2', date: '2026-12-04', changes: [
+        'Fixed: reloading the form could clear every count made so far, which also hid the Restock button. When Jotform handed the widget its last value on a reload, the widget restored from it but then started a fresh count. The tablet\u2019s own progress now comes first; Jotform\u2019s copy is used only when the tablet has none',
+      ]},
       { version: '1.49.1', date: '2026-12-04', changes: [
         'Fixed: answering the seal check could be undone a moment later when the last submission arrived from Jotform in the background. An area marked Not sealed was sealed again, and one inside a container disappeared inside it. The seal check now waits for that answer (3 seconds at most), and seals changed on this visit are never overwritten by it',
         'The background restore no longer clears counts, O2 readings or answers already made on this visit; only an area that turns out to be open is reset',
@@ -12663,17 +12666,17 @@
 
             buildUI();
 
-          // Restore saved state: try JotForm value first, then localStorage
-          var saved = null;
-          var isLocalRestore = false;
-          if (data.value) {
+          // Restore saved state: this tablet's own progress first. Jotform can
+          // hand back the widget's last value on a reload, but that copy only
+          // counts when the tablet has none (it deletes its own on submitting),
+          // and it then starts a fresh count. Taking Jotform's copy first had
+          // a reload clear every count made so far.
+          var saved = loadState();
+          var isLocalRestore = !!saved;
+          if (!saved && data.value) {
             saved = extractSyncData(data.value);
             // A value saved for a different rig or checklist is not ours
             if (saved && selectorActive && (saved.rig !== currentRig || saved.checklist !== currentChecklist)) saved = null;
-          }
-          if (!saved) {
-            saved = loadState();
-            if (saved) isLocalRestore = true;
           }
           restoredLocalTs = (isLocalRestore && saved && saved.timestamp) ? saved.timestamp : null;
           if (saved) {
