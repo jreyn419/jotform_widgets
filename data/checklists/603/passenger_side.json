@@ -630,10 +630,6 @@
             {
               "name": "IV Pump Chargers",
               "qty": 3
-            },
-            {
-              "name": "Stretcher Charger",
-              "qty": 1
             }
           ]
         },
@@ -646,6 +642,10 @@
             },
             {
               "name": "Stretcher Battery",
+              "qty": 1
+            },
+            {
+              "name": "Stretcher Charger",
               "qty": 1
             },
             {
