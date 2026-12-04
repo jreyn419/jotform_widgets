@@ -3675,8 +3675,11 @@
     // VERSION & CHANGELOG
     // =====================================================
 
-    var VERSION = '1.49.2';
+    var VERSION = '1.49.3';
     var CHANGELOG = [
+      { version: '1.49.3', date: '2026-12-04', changes: [
+        'Fixed: after an item was counted short, finishing a category or area further down sent the focus back to that item. Moving through the list now skips anything already counted, short or not; short items wait for the restock step',
+      ]},
       { version: '1.49.2', date: '2026-12-04', changes: [
         'Fixed: reloading the form could clear every count made so far, which also hid the Restock button. When Jotform handed the widget its last value on a reload, the widget restored from it but then started a fresh count. The tablet\u2019s own progress now comes first; Jotform\u2019s copy is used only when the tablet has none',
       ]},
@@ -5436,12 +5439,13 @@
             if (expandedArea) {
               var childDiv = document.getElementById('area_' + expandedArea.replace(/[^a-zA-Z0-9]/g, '_'));
               if (childDiv && groupDiv.contains(childDiv)) {
-                if (isAreaDone(expandedArea)) {
-                  // Current child is done: move on to the next unfinished plain child
+                if (isAreaCounted(expandedArea)) {
+                  // Current child is counted: move on to the next plain child with items not yet
+                  // counted (one with only short items left waits for the restock step)
                   var children = areaHierarchy[expandedGroup] || [];
                   var nextChild = null;
                   for (var nc = 0; nc < children.length; nc++) {
-                    if (!areaHierarchy[children[nc]] && INVENTORY[children[nc]] && !isAreaDone(children[nc])) {
+                    if (!areaHierarchy[children[nc]] && INVENTORY[children[nc]] && !isAreaCounted(children[nc])) {
                       nextChild = children[nc]; break;
                     }
                   }
@@ -8555,6 +8559,15 @@
       return !!(st && (st.restocked || st.outOfStock));
     }
 
+    // For moving through the list: counted, short or not. An item counted
+    // short is dealt with at the restock step, so the focus never goes back
+    // to it on its own.
+    function isItemCounted(key) {
+      if (isItemHandled(key)) return true;
+      var st = itemStates[key];
+      return !!(st && st.touched);
+    }
+
     // Item rows that are currently visible (expanded area, open category), in order.
     function getVisibleItemRows() {
       var rows = document.querySelectorAll('#areasContainer .checklist-item[data-key]');
@@ -8860,10 +8873,10 @@
         }
       }
 
-      // Forward only: never wrap back to items that were skipped
+      // Forward only: never wrap back to items that were skipped, nor stop on one counted short
       for (var fi = startIdx + 1; fi < rows.length; fi++) {
         var k = rows[fi].getAttribute('data-key');
-        if (!isItemHandled(k)) {
+        if (!isItemCounted(k)) {
           setFocusedItem(k, scroll !== false);
           return;
         }
@@ -8878,7 +8891,7 @@
       if (!items) return null;
       for (var i = 0; i < items.length; i++) {
         var key = generateKey(areaName, catName, items[i].name);
-        if (!isItemHandled(key)) return key;
+        if (!isItemCounted(key)) return key;
       }
       return null;
     }
@@ -8889,6 +8902,18 @@
         if (key) return key;
       }
       return null;
+    }
+
+    // For moving through the list: every item counted (short or not) here
+    // and in the areas inside it; a sealed area is counted
+    function isAreaCounted(name) {
+      if (taggedAreas[name]) return true;
+      if (INVENTORY[name] && firstUnhandledInArea(name)) return false;
+      var kids = areaHierarchy[name] || [];
+      for (var i = 0; i < kids.length; i++) {
+        if (INVENTORY[kids[i]] && !isAreaCounted(kids[i])) return false;
+      }
+      return true;
     }
 
     function areaNameForSection(div) {
