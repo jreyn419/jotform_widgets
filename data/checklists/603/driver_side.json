@@ -212,11 +212,6 @@
               "expires": true
             },
             {
-              "name": "Glucometer Test Strip",
-              "qty": 1,
-              "expires": true
-            },
-            {
               "name": "Magnesium Sulfate 5g/10mL",
               "qty": 1,
               "expires": true
@@ -225,10 +220,6 @@
               "name": "Glucose Oral Gel 15 mg",
               "qty": 2,
               "expires": true
-            },
-            {
-              "name": "Lancets",
-              "qty": 6
             },
             {
               "name": "Albuterol Sulfate Inhalation Solution 2.5mg/3mL",
