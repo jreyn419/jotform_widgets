@@ -304,8 +304,7 @@
             },
             {
               "name": "Electrode Bag",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Lancets",
@@ -325,14 +324,12 @@
             {
               "name": "Alcohol Prep Pads",
               "qty": 6,
-              "group": "Glucometer kit",
-              "expires": true
+              "group": "Glucometer kit"
             },
             {
               "name": "Glucometer Test Strip",
               "qty": 1,
-              "group": "Glucometer kit",
-              "expires": true
+              "group": "Glucometer kit"
             },
             {
               "name": "Glucometer",
@@ -401,13 +398,11 @@
             },
             {
               "name": "Adult/Child Defib Pads",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Infant/Pediatric Defib Pads",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             }
           ]
         },
@@ -505,8 +500,7 @@
             },
             {
               "name": "IV start kits",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Stethoscope",
@@ -522,13 +516,11 @@
             },
             {
               "name": "NS Flush",
-              "qty": 10,
-              "expires": true
+              "qty": 10
             },
             {
               "name": "IV Extension Set",
-              "qty": 6,
-              "expires": true
+              "qty": 6
             },
             {
               "name": "Coban",
@@ -566,13 +558,11 @@
           "items": [
             {
               "name": "Alcohol Prep Pads",
-              "qty": 20,
-              "expires": true
+              "qty": 20
             },
             {
               "name": "Betadine Pads",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Nail Polish Remover",
@@ -630,38 +620,32 @@
             {
               "name": "24G YELLOW",
               "qty": 4,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "22G BLUE",
               "qty": 4,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "20G PINK",
               "qty": 6,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "18G GREEN",
               "qty": 6,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "16G GRAY",
               "qty": 6,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "14G ORANGE",
               "qty": 6,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             }
           ]
         },

@@ -66,13 +66,11 @@
           "items": [
             {
               "name": "Heat Pack",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Cold Pack",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Non-Sterile 4\"x4\" Gauze Sponges Sleeve",
@@ -127,38 +125,32 @@
             {
               "name": "14G ORANGE",
               "qty": 6,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "16G GRAY",
               "qty": 6,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "18G GREEN",
               "qty": 6,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "20G PINK",
               "qty": 6,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "22G BLUE",
               "qty": 4,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "24G YELLOW",
               "qty": 4,
-              "group": "IV Catheter",
-              "expires": true
+              "group": "IV Catheter"
             },
             {
               "name": "Rubber (Elastic) Tourniquet",
@@ -166,18 +158,15 @@
             },
             {
               "name": "Alcohol Prep Pads",
-              "qty": 20,
-              "expires": true
+              "qty": 20
             },
             {
               "name": "Iodine (Betadine) Prep Pads",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Chlorhexidine Swabs",
-              "qty": 20,
-              "expires": true
+              "qty": 20
             },
             {
               "name": "Nail Polish Remover Pads",
@@ -254,8 +243,7 @@
             },
             {
               "name": "NS Flush",
-              "qty": 10,
-              "expires": true
+              "qty": 10
             },
             {
               "name": "Coban",
@@ -267,13 +255,11 @@
             },
             {
               "name": "IV start kits",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "IV Extension Set",
-              "qty": 6,
-              "expires": true
+              "qty": 6
             },
             {
               "name": "Tegaderm",
@@ -520,14 +506,12 @@
             {
               "name": "Adult/Child Defib Pads",
               "qty": 1,
-              "group": "Monitor Disposables, Temp Probes",
-              "expires": true
+              "group": "Monitor Disposables, Temp Probes"
             },
             {
               "name": "Infant/Pediatric Defib Pads",
               "qty": 1,
-              "group": "Monitor Disposables, Temp Probes",
-              "expires": true
+              "group": "Monitor Disposables, Temp Probes"
             },
             {
               "name": "Monitor Battery (charged)",
@@ -535,8 +519,7 @@
             },
             {
               "name": "Electrode Bag",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Sterile 2x2",
@@ -551,8 +534,7 @@
             {
               "name": "Alcohol Prep Pads",
               "qty": 6,
-              "group": "Glucometer kit",
-              "expires": true
+              "group": "Glucometer kit"
             },
             {
               "name": "Glucometer",
@@ -575,23 +557,19 @@
           "items": [
             {
               "name": "NS Bag 1000mL",
-              "qty": 6,
-              "expires": true
+              "qty": 6
             },
             {
               "name": "NS Bag 250mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "NS Bag 100 mL",
-              "qty": 5,
-              "expires": true
+              "qty": 5
             },
             {
               "name": "D10W Bag 25g/250mL",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             }
           ]
         }
@@ -671,8 +649,7 @@
             },
             {
               "name": "Sterile Water for Inhalation Bag 1000mL",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             }
           ]
         }

@@ -21,18 +21,15 @@
           "items": [
             {
               "name": "Sterile Distilled Water for Irrigation Box 500mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Sterile NS Water for Irrigation Box 500mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Sterile Water Humidifier Bottle (prefilled, screws onto O2 tree)",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             },
             {
               "name": "Potable Water 1 L (2 regular bottles)",
@@ -51,20 +48,17 @@
             {
               "name": "15mm I/O needle",
               "qty": 1,
-              "group": "IO Drill Kit",
-              "expires": true
+              "group": "IO Drill Kit"
             },
             {
               "name": "45mm I/O needle",
               "qty": 1,
-              "group": "IO Drill Kit",
-              "expires": true
+              "group": "IO Drill Kit"
             },
             {
               "name": "25mm I/O needle",
               "qty": 1,
-              "group": "IO Drill Kit",
-              "expires": true
+              "group": "IO Drill Kit"
             },
             {
               "name": "I/O drill",
@@ -73,13 +67,11 @@
             },
             {
               "name": "10-Drop Set",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "60-Drop Set",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Pressure Infusion Bag",
@@ -87,28 +79,23 @@
             },
             {
               "name": "Activated Charcoal 25g/120mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Ibuprofen Oral Suspension",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Acetaminophen Oral Suspension",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Epinephrine auto-injector (adult) 0.3mg",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Epinephrine auto-injector (pediatric) 0.15mg",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Arm Board (Short)",
@@ -130,23 +117,19 @@
           "items": [
             {
               "name": "Aspirin Bottle 81 mg/tablet",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Ipratropium Bromide Inhalation Solution 0.5mg/2.5mL",
-              "qty": 6,
-              "expires": true
+              "qty": 6
             },
             {
               "name": "Adenosine 6mg/2mL",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             },
             {
               "name": "Ketorolac 30mg/mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Nitroglycerin Ointment Paper",
@@ -154,48 +137,39 @@
             },
             {
               "name": "Nitroglycerin Ointment 1g/in.",
-              "qty": 5,
-              "expires": true
+              "qty": 5
             },
             {
               "name": "Nitroglycerin Vial 0.4mg/tablet",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Tranexamic Acid 1000mg/10mL",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Amiodarone 150mg/3mL",
-              "qty": 6,
-              "expires": true
+              "qty": 6
             },
             {
               "name": "Lidocaine 100mg/5mL",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Ibuprofen 200mg Tablets",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Norepinephrine 4mg/4mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Ondansetron 4mg/2mL",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             },
             {
               "name": "Ondansetron Orally Disintegrating Tablets 4mg",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "MADs",
@@ -203,38 +177,31 @@
             },
             {
               "name": "Epinephrine 1mg/1mL",
-              "qty": 5,
-              "expires": true
+              "qty": 5
             },
             {
               "name": "Labetalol 100mg/20mL",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Magnesium Sulfate 5g/10mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Glucose Oral Gel 15 mg",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Albuterol Sulfate Inhalation Solution 2.5mg/3mL",
-              "qty": 6,
-              "expires": true
+              "qty": 6
             },
             {
               "name": "Diphenhydramine 50mg/mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Diphenhydramine PO 25mg/10mL",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Medication Labels",
@@ -242,48 +209,39 @@
             },
             {
               "name": "Acetaminophen Bag 1000mg/100mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Glucagon Injection Kits 1mg/1mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Dextrose 25% (D25)",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Dextrose 50% (D50) Preload 25g/50mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Sodium Bicarbonate Preload 50mEq/50mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Atropine Sulfate Preload 1mg/10mL",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             },
             {
               "name": "Naloxone Hydrochloride Preload 2mg/2mL",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Calcium Chloride Preload 1g/10mL",
-              "qty": 4,
-              "expires": true
+              "qty": 4
             },
             {
               "name": "Epinephrine Preload 1mg/10mL",
-              "qty": 8,
-              "expires": true
+              "qty": 8
             }
           ]
         }
@@ -335,8 +293,7 @@
             },
             {
               "name": "Obstetrical Kit w/ Baby Cap",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Bedpan",
@@ -379,18 +336,15 @@
             },
             {
               "name": "Chest Seal",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Petrolatum Dressing",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "4\"x4\" Quickclot Dressing",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             },
             {
               "name": "Trauma Tourniquet",
@@ -402,8 +356,7 @@
             },
             {
               "name": "Chest Decompression Needle",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Center Punch Tool",
@@ -415,8 +368,7 @@
             },
             {
               "name": "Sterile Burn Sheet",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             }
           ]
         },
@@ -437,13 +389,11 @@
             },
             {
               "name": "Cricothyrotomy Kit",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Colorimetric CO2 Detector",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             }
           ]
         }
@@ -596,8 +546,7 @@
             {
               "name": "Lubricant Packets",
               "qty": 6,
-              "group": "OPAs/NPAs",
-              "expires": true
+              "group": "OPAs/NPAs"
             },
             {
               "name": "40mm PINK OPA",
@@ -650,44 +599,37 @@
             {
               "name": "90kg ORANGE",
               "qty": 1,
-              "group": "iGels",
-              "expires": true
+              "group": "iGels"
             },
             {
               "name": "50-90kg GREEN",
               "qty": 1,
-              "group": "iGels",
-              "expires": true
+              "group": "iGels"
             },
             {
               "name": "30-60kg YELLOW",
               "qty": 1,
-              "group": "iGels",
-              "expires": true
+              "group": "iGels"
             },
             {
               "name": "25-35kg WHITE",
               "qty": 1,
-              "group": "iGels",
-              "expires": true
+              "group": "iGels"
             },
             {
               "name": "10-25kg GRAY",
               "qty": 1,
-              "group": "iGels",
-              "expires": true
+              "group": "iGels"
             },
             {
               "name": "5-12kg BLUE",
               "qty": 1,
-              "group": "iGels",
-              "expires": true
+              "group": "iGels"
             },
             {
               "name": "2-5kg PINK",
               "qty": 1,
-              "group": "iGels",
-              "expires": true
+              "group": "iGels"
             }
           ]
         },
