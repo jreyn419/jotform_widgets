@@ -173,38 +173,31 @@
           "items": [
             {
               "name": "90+ kgs ORANGE",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "50-90 kgs GREEN",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "30-60 kgs YELLOW",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "25-35 kgs WHITE",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "10-25 kgs GRAY",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "5-12 kgs BLUE",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "2-5 kgs PINK",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             }
           ]
         }
@@ -220,53 +213,43 @@
           "items": [
             {
               "name": "Norepinephrine Bitartrate 4mg/4mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Labetalol 100mg/20mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Ondansetron 4mg/2mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Amiodarone 150mg/3mL",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             },
             {
               "name": "Magnesium Sulfate 5g/10mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Adenosine 6mg/2mL",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             },
             {
               "name": "Hydralazine 20mg/1mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Lidocaine 100mg/5mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Calcium Gluconate 1g/10mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Diphenhydramine 50mg/1mL",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             }
           ]
         },
@@ -275,8 +258,7 @@
           "items": [
             {
               "name": "Epinephrine 1mg/1mL",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             },
             {
               "name": "MADs",
@@ -297,48 +279,39 @@
           "items": [
             {
               "name": "Sodium Bicarbonate Preload 50mEq/50mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Calcium Chloride 10% Preload",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "D50W Preload 25g/50mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Atropine Sulfate Preload 1mg/10mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Epinephrine Preload 1mg/10mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Naloxone Hydrochloride Preload 2mg/2mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "NS Bag 100mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "NS Bag 250mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Dopamine Bag 400mg/250mL",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             }
           ]
         },
@@ -347,8 +320,7 @@
           "items": [
             {
               "name": "NS Flushes 10mL",
-              "qty": 5,
-              "expires": true
+              "qty": 5
             }
           ]
         },
@@ -513,78 +485,65 @@
             {
               "name": "9.0 mm",
               "qty": 2,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "8.5 mm",
               "qty": 2,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "8.0 mm",
               "qty": 2,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "7.5 mm",
               "qty": 2,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "7.0 mm",
               "qty": 2,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "6.5 mm",
               "qty": 2,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "6.0 mm",
               "qty": 2,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "5.5 mm",
               "qty": 2,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "5.0 mm",
               "qty": 2,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "4.5 mm",
               "qty": 1,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "4.0 mm",
               "qty": 1,
-              "group": "ET Tube",
-              "expires": true
+              "group": "ET Tube"
             },
             {
               "name": "3.5 mm",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "3.0 mm",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             }
           ]
         },
@@ -669,8 +628,7 @@
             },
             {
               "name": "Lubricant Packet",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Laryngoscope Handle - Adult",
@@ -854,13 +812,11 @@
           "items": [
             {
               "name": "Colorimetric CO2 Detector",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Chest Decompression Needle",
-              "qty": 3,
-              "expires": true
+              "qty": 3
             },
             {
               "name": "NC - Adult",
@@ -1099,13 +1055,11 @@
           "items": [
             {
               "name": "NS flushes",
-              "qty": 5,
-              "expires": true
+              "qty": 5
             },
             {
               "name": "Electrode Bag (At least half full)",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             }
           ]
         }
@@ -1132,13 +1086,11 @@
             },
             {
               "name": "Alcohol Prep Pads",
-              "qty": 6,
-              "expires": true
+              "qty": 6
             },
             {
               "name": "Glucometer Test Strip",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "Glucometer",
@@ -1165,23 +1117,19 @@
             },
             {
               "name": "Adult Defibrillation Pad",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "Pediatric Defibrillation Pad",
-              "qty": 2,
-              "expires": true
+              "qty": 2
             },
             {
               "name": "PO aspirin",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             },
             {
               "name": "SL nitroglycerin",
-              "qty": 1,
-              "expires": true
+              "qty": 1
             }
           ]
         }
