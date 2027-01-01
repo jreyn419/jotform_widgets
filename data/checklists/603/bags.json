@@ -1054,10 +1054,6 @@
           "name": "General",
           "items": [
             {
-              "name": "NS flushes",
-              "qty": 5
-            },
-            {
               "name": "Electrode Bag (At least half full)",
               "qty": 1
             }
